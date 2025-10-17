@@ -1,6 +1,7 @@
 # Canonical's Sphinx Starter Pack
 
 *A pre-configured repository to build and publish documentation with Sphinx.*
+*Note: this is a test fork made on 17 October 2025.*
 
 ## Description
 
